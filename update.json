@@ -1,0 +1,17 @@
+{
+  "versionName": "1.1.0",
+  "versionCode": 2,
+  "apkUrl": "",
+  "apkParts": [
+    "https://raw.githubusercontent.com/aalasfer2026/genius-mobile-updates/main/Genius.apk.part00",
+    "https://raw.githubusercontent.com/aalasfer2026/genius-mobile-updates/main/Genius.apk.part01",
+    "https://raw.githubusercontent.com/aalasfer2026/genius-mobile-updates/main/Genius.apk.part02",
+    "https://raw.githubusercontent.com/aalasfer2026/genius-mobile-updates/main/Genius.apk.part03",
+    "https://raw.githubusercontent.com/aalasfer2026/genius-mobile-updates/main/Genius.apk.part04",
+    "https://raw.githubusercontent.com/aalasfer2026/genius-mobile-updates/main/Genius.apk.part05",
+    "https://raw.githubusercontent.com/aalasfer2026/genius-mobile-updates/main/Genius.apk.part06"
+  ],
+  "sha256": "135237c358b920174687a05bf7d7970f7d12aa2deee1cf59e57f3211c38dfe7f",
+  "notes": "تحديث أونلاين داخل التطبيق + تسجيل دخول جوجل.",
+  "mandatory": false
+}
